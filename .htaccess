@@ -1,0 +1,9 @@
+<IfModule mod_mime.c>
+    AddType application/manifest+json .webmanifest
+    AddType application/javascript .js
+    AddType text/javascript .js
+</IfModule>
+
+<Files "mail_config.local.php">
+    Require all denied
+</Files>

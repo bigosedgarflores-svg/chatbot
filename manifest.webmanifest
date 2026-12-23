@@ -1,0 +1,19 @@
+{
+  "name": "ChatBoot",
+  "short_name": "ChatBoot",
+  "description": "Panel de atención de WhatsApp para la escuela",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071b2c",
+  "theme_color": "#0f8e8a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "img/new-logo-mayan.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

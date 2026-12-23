@@ -1,0 +1,13 @@
+{
+  "name": "whatsapp-escuela-bot",
+  "version": "1.0.0",
+  "description": "Chatbot con WhatsApp Business Platform Cloud API de Meta, menu de departamentos, MySQL y panel PHP.",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.0"
+  }
+}
